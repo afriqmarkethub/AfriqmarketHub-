@@ -1,0 +1,13 @@
+* app.py
+* ops.py
+* requirements.txt
+* Procfile
+* runtime.txt
+* wsgi.py
+* README.md
+* static/css/ops.css
+* templates/ops/admin.html
+* templates/ops/admin_login.html
+* templates/ops/dashboard.html
+* templates/ops/login.html
+* templates/ops/vendor_communication.html
